@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "coldessential",
+  "version": "0.7.0",
+  "name": "Cold Essential",
+  "environment": "client",
+  "entrypoints": { "client": ["de.coldessential.ColdEssential"] },
+  "mixins": ["coldessential.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}

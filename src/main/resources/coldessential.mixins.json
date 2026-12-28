@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.coldessential.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["DropKeyMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
